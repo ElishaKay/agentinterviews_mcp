@@ -21,6 +21,10 @@ Agent Interviews is a cutting-edge AI interview-as-a-service platform that helps
 
 With Agent Interviews, you can deploy customizable AI interviewers that evaluate candidates through natural conversation, provide detailed reports, and integrate with your existing hiring workflow.
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/thinkchainai-agentinterviews-mcp).
+
 ## Overview
 
 The Agent Interviews MCP server provides a standardized way for AI assistants to access your interview data, reports, and transcripts using the [Model Context Protocol (MCP)](https://modelcontextprotocol.io). This integration allows Claude, Cursor, and other MCP-compatible AI assistants to seamlessly interact with your Agent Interviews account.
